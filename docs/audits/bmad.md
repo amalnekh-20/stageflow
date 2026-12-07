@@ -7,7 +7,12 @@
 - **Auditeur :** Amal nekhdou
 
 ## Ce que l'installation ajoute au projet
-À compléter après l'installation (résultat de `git status`).
+Installation effectuée avec `npx bmad-method@6.12.4 install --modules bmm --tools opencode` (résultat observé via `git status`) :
+- `.agents/` : 29 skills BMAD pour OpenCode (`.agents/skills/`, 214 fichiers).
+- `.opencode/` : 29 commandes BMAD (`.opencode/commands/`, 29 fichiers).
+- `_bmad/` : modules `core` et `bmm` (`6.12.4`), configuration et manifests (21 fichiers).
+- `_bmad-output/` : dossier de sortie des artefacts BMAD créé à la racine.
+- Aucun secret ni fichier `.env` ajouté ou modifié.
 
 ## Scripts ou téléchargements externes
 - Aucun script `preinstall`, `install` ou `postinstall` dans package.json.

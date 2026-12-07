@@ -8,5 +8,5 @@
 
 Tous les membres développent : les rôles définissent qui valide, pas qui code.
 
-**Assistant de code choisi :** 
+**Assistant de code choisi :** OpenCode
 **Date de déclaration :** 18/10/2026
